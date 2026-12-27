@@ -5,6 +5,10 @@
         xmlns:calendarControls="using:CalendarControl.Avalonia.Controls"
         mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
         x:Class="CalendarControl.Avalonia.Sandbox.MainWindow"
-        Title="CalendarControl.Avalonia.Sandbox">
-    <calendarControls:CalendarControl View="Day"/>
+        Title="CalendarControl.Avalonia.Sandbox"
+        x:Name="Root">
+    <calendarControls:CalendarControl 
+        View="Month"
+        Events="{Binding #Root.Events}"
+        />
 </Window>
