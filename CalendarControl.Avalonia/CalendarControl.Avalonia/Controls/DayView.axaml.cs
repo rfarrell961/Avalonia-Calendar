@@ -5,7 +5,7 @@ using CalendarControl.Avalonia.Classes;
 
 namespace CalendarControl.Avalonia.Controls
 {
-    internal partial class DayView : CalendarViewControl
+    internal partial class DayView : CalendarViewBase
     {
         public DayView()
         {

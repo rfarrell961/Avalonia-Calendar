@@ -6,17 +6,16 @@
              xmlns:classes="using:CalendarControl.Avalonia.Classes"
              mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
              x:Class="CalendarControl.Avalonia.Controls.CalendarControl"
-             x:DataType="local:CalendarControl">
-    <Design.DataContext>
-        <local:CalendarControl/>
-    </Design.DataContext>
-
-    <ContentControl 
-        Content="{Binding View}"
-        DataContext="{Binding}"
+             x:DataType="local:CalendarControl"
+             x:Name="Root">
+    <ContentControl
+        Content="{Binding #Root.View}"
+        DataContext="{Binding #Root}"
         >
         <ContentControl.ContentTemplate>
-            <classes:CalendarViewDataTemplate/>
+            <classes:CalendarViewDataTemplate
+                Events="{Binding #Root.Events}"
+                />
         </ContentControl.ContentTemplate>
     </ContentControl>
 </UserControl>

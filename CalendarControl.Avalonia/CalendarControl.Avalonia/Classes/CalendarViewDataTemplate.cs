@@ -1,5 +1,6 @@
 ﻿using Avalonia.Controls;
 using Avalonia.Controls.Templates;
+using Avalonia.Data;
 using CalendarControl.Avalonia.Controls;
 using System;
 using System.Collections.Generic;
@@ -10,19 +11,31 @@ namespace CalendarControl.Avalonia.Classes
 {
     internal class CalendarViewDataTemplate : IDataTemplate
     {
+        [AssignBinding]
+        public BindingBase? Events { get; set; }
+
         public Control? Build(object? param)
         {
+            CalendarViewBase view;
             switch (param)
             {
                 case CalendarViewTypes.Day:
-                    return new DayView();
+                    view = new DayView();
+                    break;
                 case CalendarViewTypes.Week:
-                    return new WeekView();
+                    view = new WeekView();
+                    break;
                 case CalendarViewTypes.Month:
-                    return new MonthView();
+                    view = new MonthView();
+                    break;
                 default:
-                    return new TextBlock { Text = $"Unknown calendar view type: {param}"}; ;
+                    return new TextBlock { Text = $"Unknown calendar view type: {param}"};
             }
+
+            if (Events != null)
+                view.Bind(CalendarViewBase.EventsProperty, Events);
+
+            return view;
         }
 
         public bool Match(object? data)
