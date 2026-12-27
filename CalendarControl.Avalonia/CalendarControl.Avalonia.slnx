@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="CalendarControl.Avalonia.Sandbox/CalendarControl.Avalonia.Sandbox.csproj" />
   <Project Path="CalendarControl.Avalonia/CalendarControl.Avalonia.csproj" />
 </Solution>

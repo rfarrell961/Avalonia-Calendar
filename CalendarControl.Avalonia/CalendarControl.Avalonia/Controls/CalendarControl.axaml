@@ -1,0 +1,22 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:local="using:CalendarControl.Avalonia.Controls"
+             xmlns:classes="using:CalendarControl.Avalonia.Classes"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="CalendarControl.Avalonia.Controls.CalendarControl"
+             x:DataType="local:CalendarControl">
+    <Design.DataContext>
+        <local:CalendarControl/>
+    </Design.DataContext>
+
+    <ContentControl 
+        Content="{Binding View}"
+        DataContext="{Binding}"
+        >
+        <ContentControl.ContentTemplate>
+            <classes:CalendarViewDataTemplate/>
+        </ContentControl.ContentTemplate>
+    </ContentControl>
+</UserControl>
