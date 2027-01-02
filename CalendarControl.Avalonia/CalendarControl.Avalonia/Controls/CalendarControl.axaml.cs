@@ -9,7 +9,7 @@ namespace CalendarControl.Avalonia.Controls
     {
         public const int NUM_MONTHS = 12;
 
-        private CalendarViewTypes _view;
+        private CalendarViewTypes _view = CalendarViewTypes.Week;
         public CalendarViewTypes View
         {
             get => _view;

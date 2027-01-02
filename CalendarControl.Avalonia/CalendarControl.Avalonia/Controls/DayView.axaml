@@ -1,8 +1,13 @@
 <UserControl xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:emit="using:System.Reflection.Emit"
+             xmlns:local="using:CalendarControl.Avalonia.Controls"
              xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:security="using:System.Net.Security"
              mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
-             x:Class="CalendarControl.Avalonia.Controls.DayView">
+             x:Class="CalendarControl.Avalonia.Controls.DayView"
+             x:Name="Root"
+             x:DataType="local:DayView">
   Day View
 </UserControl>

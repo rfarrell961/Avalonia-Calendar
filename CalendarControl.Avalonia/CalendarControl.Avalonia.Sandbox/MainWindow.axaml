@@ -8,7 +8,7 @@
         Title="CalendarControl.Avalonia.Sandbox"
         x:Name="Root">
     <calendarControls:CalendarControl 
-        View="Month"
+        View="Week"
         Events="{Binding #Root.Events}"
         />
 </Window>
